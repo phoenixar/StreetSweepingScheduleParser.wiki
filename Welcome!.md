@@ -8,6 +8,13 @@ The python code for this project will parse the street sweeping schedule data in
 # San Diego Street Sweeping Data Sample: 
 The data used in this project can be found at: 
 [http://catalog.opensandiego.org/opendata/search/?sort=name&dir=asc&qs=sweep](http://catalog.opensandiego.org/opendata/search/?sort=name&dir=asc&qs=sweep)
+## Sample unparsed recurring date strings:
+>*"Not Posted, Both Sides Odd Month 4th Wed"
+>*"Not Posted, Both Sides Even Month 4th Fri"
+>*"Not Posted, Both Sides Odd Month 1st Thu"
+>*"Not Posted, Both Sides Even Month 3rd Thu"
+>*"Posted, Both Sides Odd Month 4th Thu"
+>*"Not Posted, Both Sides Odd Month 1st Thu"
 
 # Python Libraries
 The libraries that can be used for this code are found here: 
