@@ -17,6 +17,8 @@ http://meta-guide.com/software-meta-guide/100-best-github-natural-language-parsi
 >Recurrent is a python library for natural language parsing of dates and recurring events. It turns strings like >"every tuesday and thurs until next month" into RFC-compliant RRULES, to be fed into a calendar api or python->dateutil's rrulestr.
 >pip install recurrent
 https://github.com/kvh/recurrent
+Recurrent Dependency: parsedatetime
+https://github.com/bear/parsedatetime
 
 
 # License
