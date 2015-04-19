@@ -9,6 +9,14 @@ The python code for this project will parse the street sweeping schedule data in
 The data used in this project can be found at: 
 [http://catalog.opensandiego.org/opendata/search/?sort=name&dir=asc&qs=sweep](http://catalog.opensandiego.org/opendata/search/?sort=name&dir=asc&qs=sweep)
 
+# Python Libraries
+The libraries that can be used for this code are found here: 
+## List of Natural language parsing code samples (in Github): 
+http://meta-guide.com/software-meta-guide/100-best-github-natural-language-parsing/
+## Recurrent 
+>Recurrent is a python library for natural language parsing of dates and recurring events. It turns strings like >"every tuesday and thurs until next month" into RFC-compliant RRULES, to be fed into a calendar api or python->dateutil's rrulestr.
+>pip install recurrent
+https://github.com/kvh/recurrent
 
 
 # License
